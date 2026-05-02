@@ -1,0 +1,6 @@
+gradio
+pymupdf
+sentence-transformers
+faiss-cpu
+transformers
+torch

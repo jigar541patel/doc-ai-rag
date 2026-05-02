@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual env
+venv/
+venv311/
+.env/
+
+# OS
+.DS_Store
+
+# Models (important!)
+*.bin
+*.pt
+
+# Gradio temp
+tmp/
